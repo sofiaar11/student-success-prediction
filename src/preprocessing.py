@@ -12,6 +12,10 @@ def explore_data(data):
     print("Apercu des donnees :")
     print(data.head())
 
+    print("\nDimensions du dataset :")
+    print("Nombre de lignes :", data.shape[0])
+    print("Nombre de colonnes :", data.shape[1])
+
     print("\nInformations sur les donnees :")
     data.info()
 
