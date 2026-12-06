@@ -2,7 +2,7 @@
 import pandas as pd
 
 from sklearn.model_selection import train_test_split
-from sklearn.tree import DecisionTreeClassifier
+from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 
 
@@ -29,7 +29,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 
 # Creer et entrainer le modele
-model = DecisionTreeClassifier(random_state=42)
+model = RandomForestClassifier(random_state=42)
 model.fit(X_train, y_train)
 
 
