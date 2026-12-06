@@ -2,20 +2,16 @@
 # Student Success Prediction
 
 ## Description
-Ce projet consiste à développer un modèle de Machine Learning pour prédire la réussite des étudiants à partir de leurs données académiques.
+Application IA permettant d'estimer le risque de non-reussite academique des etudiants.
 
-## Technologies utilisées
+## Objectifs
+- Analyser les resultats academiques.
+- Preparer les donnees.
+- Entrainer un modele de Machine Learning.
+- Produire une prediction explicable.
+
+## Technologies
 - Python
 - Pandas
 - Scikit-learn
 - Git et GitHub
-
-## Structure du projet
-- `data/` : contient le dataset.
-- `src/` : contient les scripts Python.
-- `tests/` : contient les tests.
-- `requirements.txt` : contient les dépendances du projet.
-
-## Modèles utilisés
-- Decision Tree
-- Random Forest
