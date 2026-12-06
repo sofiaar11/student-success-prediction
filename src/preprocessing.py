@@ -16,6 +16,9 @@ def explore_data(data):
     print("Nombre de lignes :", data.shape[0])
     print("Nombre de colonnes :", data.shape[1])
 
+    print("\nValeurs manquantes par colonne :")
+    print(data.isnull().sum())
+
     print("\nInformations sur les donnees :")
     data.info()
 
