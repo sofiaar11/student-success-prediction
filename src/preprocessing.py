@@ -25,5 +25,16 @@ def check_missing_values(data):
 
 
 def clean_data(data):
-    """Supprimer les lignes contenant des valeurs manquantes."""
-    return data.dropna()
+    """Remplacer les valeurs manquantes par la mediane ou le mode."""
+    data = data.copy()
+
+    for column in data.columns:
+        if data[column].isnull().any():
+            if pd.api.types.is_numeric_dtype(data[column]):
+                data[column] = data[column].fillna(data[column].median())
+            else:
+                mode = data[column].mode()
+                if not mode.empty:
+                    data[column] = data[column].fillna(mode[0])
+
+    return data
