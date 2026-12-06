@@ -1,0 +1,26 @@
+# Environnements Python
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Modèles générés
+models/*.pkl
+models/*.joblib
+
+# Données privées et secrets
+data/private/
+.env
+
+# Paramètres locaux des éditeurs
+.vscode/
+.idea/
